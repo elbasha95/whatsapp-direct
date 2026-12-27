@@ -1,0 +1,9 @@
+build/
+*.keystore
+*.apk
+*.aar
+*.jar
+*.so
+tools/
+downloads/
+libs/
